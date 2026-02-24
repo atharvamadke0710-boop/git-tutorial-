@@ -1,5 +1,5 @@
 # The best github repo
-this is readme file
+This is readme file
 - Sleep 
 - Eat 
 - Code 
